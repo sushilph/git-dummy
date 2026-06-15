@@ -4,5 +4,5 @@
   "version": "1.0.0",
   "environment": "production",
   "salsa_intensity_levels": ["mild", "medium", "hot", "nuclear"],
-  "allow_pineapple_on_tacos": false
+  "allow_pineapple_on_tacos": true
 }

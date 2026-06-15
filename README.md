@@ -9,6 +9,7 @@ This repository holds the cutting-edge source code for the world's first interne
 3. Receive imaginary tacos.
 
 ## Current Roadmap
+## Current Roadmap
 - [x] Basic shell script for taco creation.
-- [ ] Add support for Guacamole modules (Premium feature).
+- [/] Add support for Guacamole modules (In Progress...).
 - [ ] Fix bug where mild salsa accidentally triggers nuclear alerts.
