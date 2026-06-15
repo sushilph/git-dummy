@@ -10,5 +10,7 @@ This repository holds the cutting-edge source code for the world's first interne
 
 ## Current Roadmap
 - [x] Basic shell script for taco creation.
-- [ ] Add support for Guacamole modules (Premium feature).
-- [ ] Fix bug where mild salsa accidentally triggers nuclear alerts.
+## Current Roadmap
+- [x] Basic shell script for taco creation.
+- [x] Add support for Guacamole modules.
+- [x] Implement VIP Loyalty Discount System.
