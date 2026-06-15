@@ -1,0 +1,9 @@
+
+# Ignore python cache files
+__pycache__/
+*.pyc
+
+# Ignore secret credentials and local logs
+secrets.txt
+taco_logs.log
+.DS_Store
